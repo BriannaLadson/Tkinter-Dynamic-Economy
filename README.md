@@ -55,3 +55,7 @@ Each in-game day:
   - Prices stabilize or decrease
 
 This creates emergent economic behavior across towns.
+
+***
+## TkTrading Game
+[Here](https://github.com/BriannaLadson/TkTrading-Game) is a simple trading game made with Python & Tkinter that uses the same dynamic economy system.
